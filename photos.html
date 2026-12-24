@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Photography</title>
+<meta name="claude:search" content="A photography page in the style of an 8-bit home computer disk directory. Albums are listed as files; on a wide screen the album list is a narrow column on the left and the chosen album Lightroom slideshow fills the rest of the window in a bordered frame, above a strip of photographs that draw in line by line, and a photograph opens full size with arrow keys to step through.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050818">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%230c1c5a'/%3E%3Cpath d='M5 1h2v5H5zM1 5h2v1H1zM2 6h4v1H2z' fill='%235a9cff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:J8;src:url(data:font/woff2;base64,d09GMgABAAAAAATYAAoAAAAAIoQAAASLAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgTYKuUSpIwE2AiQDgQILgQIABCAFWgeEHBsqGRFVmwcx/pDcNnXW6oaDiBSChmksMtRUOiaTaZTpYZGj/epbZm+Jh76l+3u31KJQqR4ZR7BonN+RkXkYgdEYXbtGj5Wz7SZp81y/3yI8ShX13gyyeHAoz9C8pr6FeGnWu8JIRKtsRnUMf0aJ84+AUb2rzS8OZP8D+louUGY3HMaq4G3RXf9rqVLdPddGqAnxeLgZdH/q61KhhxuWmmT3fd3Iu6cAIoBSCDUODERBpdGwABjGQngA82nq5HMZO8PBRCZciZVa5bpNOEXGuN2vJ5+ivoJLK5xsUQ/7A9nZB0EG00UfGX2IcbWozTNodl3+ghxDERzD/HGCgEpOJI6gsoadg+twObyaLhIGSDJXSEML+23kH3mTUz73+Hx83L4UGwByKnsOpjQmh80gkXnwKCySiMZQCRQ6C4Q5CEFXgfV90MYbYB3AFhEVPC8peYHwKoVCVBKRVypUROLRVnhYkxvNHwMdy8kQZQwPtbys2UpD3Buh03+9mUxds5vHoCW8tZVlKePM9NOiRdjm9jKAZwohhDUn1m6u3ellYdk8Q5FJomnlIvjE1Gtr55v6ICYyZNM1pYxST0EOW3j2bYjWorfEIOpJtRTH9zLEHpg9DQQVkj0FlORjIwiGKpGpAulPk/PQCmRQlM2p1IExTIZrCZLO8mCbPYWSvPAsvJKJSxSSTs5MOEwHxHNUVCeYYdUUeoYwzFcvhV5y2sAlaCbYC70QNeJT8NrQCI8OhsrI9Oq1hEuBdSsPXFfF0Fr5IhN5AIRJIKYokcMw+yHoZITsJTXNIqFS24CsVy4Up7r10gmjSUBBvybfJNGJ1Pf1pbcpyZlJJ5kHAZp1eqjLynsDnOh9BCWyZXsx/DLRzsqbQqQazw9q7OloNcK+JIppAjS0o5ZmyVgiIRoOVLg0mgXglRwOThmLJQxA2OdbLtdDRpqP9mhnKKTwS6QciuR3MULMXLKjmcqGysZyHvy5Ijr+2SJGHapo9siG1ts5jUsdit6CqAegya4ptp2hhYhBscyKbKeDcfAqJrGIEntp+RoVeRHZl2o6/IpijAOD5++r+rhlLxWH2D500VvRJOhLZN5SMd6PkAsp/XBS42XeQ2O6nNQJEsJmF4tsew2BM3O4gX6HrUQDn+gUvWZ/lD85zeJxrdhFp0dJD6Iqe2A/O+xbyleDawqdsbE4eIMRqPeRicmugCb6Y1QiwDVBZBdRmRdx1S2kQMwTDqLY+498JxdvbE3OtmbWLOUPub78nzfw/w8OwFfmofZnyKhsoGcABfrIqIAKBfzbpSL7XAXMeeGArvm8OoNt5xko1zVfe8pijaCk0J8wKtNFrAD2f/T/clBYTAFgS+sZWJpqmVFRvOy5mINKR0vHjDk9AyMThQVLVqzZFDDChDIupNLGOs8PwihO0iwvyqpu2q4fxmle1m0/zut+3u8HvxfTCgDC4AgkCo3BwsbBzd+4CxQAYXAEEoXOZ5wCBUAYHIFE5T0Owc33OCdf+ziQvwbq4AAaBY0G3MYG6CaO3GS4KRE5m2mtzNnoVZV5bdkQe+MAAA==) format("woff2");font-display:block}
+:root{--bg:#0c1c5a;--edge:#050818;--ink:#a8ccff;--dim:#5a7cc8;--hot:#ffd23c;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--edge);height:100%;overflow:hidden}
+:root{--b:clamp(4px,1.6vmin,16px);--c:40;--r:34;--fs:min(40px,calc((100vw - 2*var(--b))/var(--c)),calc((100vh - 2*var(--b))/var(--r)),calc((100dvh - 2*var(--b))/var(--r)))}
+@media (max-aspect-ratio:4/5){:root{--c:28;--r:44}}
+body{margin:0;height:100%;max-height:100dvh;display:flex;flex-direction:column;overflow:hidden;background:var(--bg);color:var(--ink);font:var(--fs)/1.25 J8,"Courier New",monospace;text-transform:uppercase;-webkit-text-size-adjust:none;border:var(--b) solid var(--edge)}
+header{flex:none;background:var(--edge);margin:calc(-1*var(--b)) calc(-1*var(--b)) 0;padding:var(--b) calc(1em + var(--b)) .25em}
+main{flex:1;min-height:0;display:flex;flex-direction:column;padding:1em;overflow:auto}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible,.inv{background:var(--ink);color:var(--bg);outline:0}
+a:focus-visible{box-shadow:0 0 0 3px var(--hot)}
+p{margin:0}.ls p{padding-left:3ch;text-indent:-3ch}.gap{height:1.25em}.dim{color:var(--dim)}.hot{color:var(--hot)}
+#logo{display:block;flex:none;width:8.6em;max-width:100%;height:auto;margin:0 0 .7em -.15em}
+.cur{animation:blink 1.06s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><a href="index.html">JACK WALLACE</a></header>
+<main>
+<nav id="side">
+<p><a href="index.html" class="dim">← HOME</a></p>
+<div class="gap"></div>
+<p>DIRECTORY OF D1:PHOTOS</p>
+<div id="dir"></div>
+<p id="free" class="dim"></p>
+<div class="gap"></div>
+</nav>
+<div id="album"></div>
+<dialog id="view"><img id="big" alt=""><p id="vcap"></p><p><button id="vprev">← BACK</button> <button id="vnext">NEXT →</button> <button id="vx">ESC</button></p></dialog>
+<style>
+#dir p{display:flex;gap:2ch;max-width:44ch}#dir a{flex:1;padding-left:1ch}#dir span{white-space:nowrap}
+#album{flex:1;min-height:0;display:flex;flex-direction:column}#album>*{flex:none}
+@media (min-aspect-ratio:1/1) and (min-width:760px){:root{--c:80;--r:34}main{display:grid;grid-template-columns:minmax(0,20%) minmax(0,1fr);gap:1.5em}#side{min-height:0;overflow:auto}#side .gap:last-child{display:none}#album{min-height:0}}
+.frame{position:relative;flex:1 1 0!important;min-height:6em;border:.17em solid var(--ink);background:var(--edge);margin:.4em 0}.frame p{position:absolute;left:12px;top:8px}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.grid{display:flex;gap:.4em;overflow-x:auto;height:4.5em;margin:0 0 .4em}
+.grid button{display:block;flex:none;height:100%;position:relative;padding:0;border:.12em solid var(--ink);background:var(--edge);cursor:pointer;aspect-ratio:3/2;overflow:hidden}
+.grid button:hover,.grid button:focus-visible{border-color:var(--hot);outline:0}
+.grid img{display:block;width:100%;height:100%;object-fit:cover}
+.grid button::after{content:'';position:absolute;inset:0;background:var(--edge);transform-origin:bottom}
+.grid button.in::after{animation:scan .5s steps(12) forwards}@keyframes scan{to{transform:scaleY(0)}}
+button{font:inherit;color:var(--ink);background:none;border:0;padding:0 .25em;cursor:pointer;text-transform:inherit}
+dialog{background:var(--edge);color:var(--ink);border:4px solid var(--ink);padding:12px;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:#050818e6}dialog img{display:block;max-width:calc(96vw - 32px);max-height:calc(96vh - 120px);margin:0 auto 8px}
+</style>
+<script src="photos.js"></script>
+</main>
+<script>
+{
+const lg=document.getElementById('logo')
+}
+{
+const R=(window.REELS||[]).map(r=>({...r,id:r.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}))
+const dir=document.getElementById('dir'),album=document.getElementById('album')
+let shown=null,at=0
+const wide=matchMedia('(min-aspect-ratio:1/1) and (min-width:760px)');wide.addEventListener('change',()=>show())
+R.forEach(r=>{const p=document.createElement('p'),a=document.createElement('a');a.href='#'+r.id;a.textContent=r.title;const n=document.createElement('span');n.className='dim';n.textContent=r.photos.length?' PIC '+String(r.photos.length).padStart(3,'0'):'';p.append(a,n);dir.append(p)})
+document.getElementById('free').textContent=R.length+' ALBUMS'
+function show(){
+  const r=R.find(r=>r.id==location.hash.slice(1))||(wide.matches?R[0]:null);album.textContent='';shown=r||null;dir.querySelectorAll('a').forEach(a=>{const on=r&&a.hash=='#'+r.id;a.className=on?'inv':'';if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})
+  if(!r)return
+  const t=document.createElement('p');t.textContent='LOAD "D1:'+r.title+'"';album.append(t)
+  const sid=(r.link.match(/shares\/(\w+)/)||[])[1]
+  if(sid){const box=document.createElement('div'),f=document.createElement('iframe'),note=document.createElement('p');box.className='frame';note.className='dim';note.textContent='LOADING FROM LIGHTROOM...';f.title=r.title+', slideshow from Lightroom';f.allow='fullscreen';f.allowFullscreen=true;f.src='https://lightroom.adobe.com/embed/shares/'+sid+'/slideshow?background_color=%23050818&color=%23a8ccff';box.append(note,f);album.append(box)}
+  if(r.photos.length){
+    const g=document.createElement('div');g.className='grid'
+    r.photos.forEach((p,i)=>{const b=document.createElement('button'),im=new Image();im.decoding='async';im.alt=r.title+', photograph '+(i+1)+' of '+r.photos.length;im.width=p[2];im.height=p[3];im.onload=()=>b.classList.add('in');im.src=p[0];b.append(im);b.onclick=()=>open(i);g.append(b)})
+    album.append(g)
+  } else if(!sid){ const p=document.createElement('p');p.className='dim';p.textContent='NO PICTURES ON DISK YET.';album.append(p) }
+  const l=document.createElement('p'),a=document.createElement('a');a.href=r.link;a.target='_blank';a.rel='noopener';a.textContent='OPEN IN LIGHTROOM →';l.append(a);album.append(l)
+}
+const dlg=document.getElementById('view'),big=document.getElementById('big'),cap=document.getElementById('vcap')
+function open(i){if(!shown)return;const n=shown.photos.length;at=(i+n)%n;const p=shown.photos[at];big.src=p[1];big.alt=shown.title+', photograph '+(at+1)+' of '+n;cap.textContent=shown.title+'  '+(at+1)+'/'+n;if(!dlg.open)dlg.showModal();const nx=new Image();nx.src=shown.photos[(at+1)%n][1]}
+document.getElementById('vprev').onclick=()=>open(at-1);document.getElementById('vnext').onclick=()=>open(at+1);document.getElementById('vx').onclick=()=>dlg.close()
+dlg.addEventListener('click',e=>{if(e.target==dlg)dlg.close()})
+addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key=='ArrowRight')open(at+1);if(e.key=='ArrowLeft')open(at-1)})
+addEventListener('hashchange',show);show()
+}
+</script>
+</body>
+</html>
